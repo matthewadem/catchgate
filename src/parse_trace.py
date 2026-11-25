@@ -1,15 +1,13 @@
 #!/usr/bin/env python3
-"""CatchGate trace parser: strace output -> JSONL event stream.
+"""CatchGate trace parser: strace -f output -> ordered JSONL events.
 
-Reads a strace -f trace, keeps three syscall families, and yields one dict
-per event in file order (order matters: the chain rule consumes it).
-
-    {"seq": 1, "pid": 12, "type": "exec",    "target": "/usr/local/bin/npm",   "result": "ok"}
-    {"seq": 2, "pid": 22, "type": "open",    "target": "/home/devuser/.npmrc", "result": "ok"}
-    {"seq": 3, "pid": 20, "type": "connect", "target": "192.0.2.1:443",        "result": "ENETUNREACH"}
+Keeps execve, open/openat and connect calls, one dict per event in file
+order (order matters: the chain rule consumes it). System calls that strace
+prints on two lines ("... <unfinished ...>" / "<... resumed>") are
+reassembled before parsing; skipping them was the bug behind the withdrawn
+2026-11-20/21 numbers.
 
 Usage: python3 parse_trace.py <tracefile>   (prints JSONL to stdout)
-The rules engine imports events() directly as a library.
 """
 import json
 import re
@@ -30,6 +28,14 @@ UNIX_RE = re.compile(r'sun_path="([^"]+)"')
 # the return value sits after the closing paren of the arguments:
 #   `) = 18`  -> ok      `) = -1 ENOENT (No such file or directory)` -> ENOENT
 RESULT_RE = re.compile(r'\)\s*=\s*(-?\d+)(?:\s+([A-Z0-9_]+))?')
+# strace -f interleaves threads: a call still running when another thread is
+# scheduled gets printed as two lines,
+#     22    openat(AT_FDCWD, "/home/devuser/.npmr <unfinished ...>
+#     22    <... openat resumed>c", O_RDONLY|O_CLOEXEC) = 18
+# Stash the head, stitch the tail on when it arrives, parse the whole call.
+WANTED = ("execve", "open", "openat", "connect")
+SPLIT_HEAD_RE = re.compile(r'^\s*(\d+)\s+(\w+)\(')
+SPLIT_TAIL_RE = re.compile(r'^\s*(\d+)\s+<\.\.\. (\w+) resumed>(.*)$')
 
 
 def result_of(line):
@@ -45,14 +51,27 @@ def result_of(line):
 
 def events(path):
     """Yield one event dict per matched syscall, in file order."""
-    seq, skipped = 0, 0
+    seq, rejoined = 0, 0
+    split = []  # (pid, syscall, head text) waiting for their "resumed" tail
     with open(path) as fh:
-        for line in fh:
-            # strace -f interleaves threads: some calls get split across
-            # "<unfinished ...>" and "... resumed>" lines. Skip them (counted).
-            if "unfinished" in line or "resumed" in line:
-                skipped += 1
+        for raw in fh:
+            if "<unfinished ...>" in raw:
+                head = raw.split("<unfinished ...>", 1)[0]
+                m = SPLIT_HEAD_RE.match(head)
+                if m and m.group(2) in WANTED:
+                    split.append((m.group(1), m.group(2), head))
                 continue
+            line = raw
+            m = SPLIT_TAIL_RE.match(raw)
+            if m:
+                for i, (pid, name, head) in enumerate(split):
+                    if (pid, name) == (m.group(1), m.group(2)):
+                        line = head + m.group(3)
+                        del split[i]
+                        rejoined += 1
+                        break
+                else:
+                    continue  # its head was not a syscall we keep
 
             m = EXEC_RE.match(line)
             if m:
@@ -80,7 +99,7 @@ def events(path):
                 yield {"seq": seq, "pid": int(m.group(1)), "type": "connect",
                        "target": target, "result": result_of(line)}
                 continue
-    print(f"skipped {skipped} unfinished/resumed lines", file=sys.stderr)
+    print(f"rejoined {rejoined} split syscalls", file=sys.stderr)
 
 
 def main():

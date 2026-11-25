@@ -1,0 +1,244 @@
+package,verdict_exempt,rules_exempt,verdict_strict,rules_strict
+3layerdipstack6jqkjs-0.1.4,ALLOW,,ALLOW,
+3stripes-common-999.0.3,BLOCK,R3:hostname x3|R3:cat x2|R3:head x3|R3:id x1|R3:whoami x1|R3:uname x1,BLOCK,R3:hostname x3|R1:chain x10|R2:network-attempt x10|R3:cat x2|R3:head x3|R3:id x1|R3:whoami x1|R3:uname x1
+abstract-http-request-2.3.1,BLOCK,R3:whoami x2|R3:hostname x2|R3:date x2,BLOCK,R3:whoami x2|R3:hostname x2|R3:date x2
+ac-dom-metrics-1.0.0,ALLOW,,ALLOW,
+ac-window-delegate-1.0.0,ALLOW,,ALLOW,
+actions-experiment-109.19.9,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+ad-language-monitor-9.9.9,ALLOW,,ALLOW,
+agoda.cronos.activities.client-side-9.2.4,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+airbnb-datepickeroptions-10.0.0,BLOCK,R1:chain x1|R2:network-attempt x1,BLOCK,R1:chain x5|R2:network-attempt x5
+altoqitec-design-system-react-7.0.5,ALLOW,,ALLOW,
+amiga-fwk-nodejs-log-331.0.0,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+annotate-pure-calls-9.9.0,ALLOW,,ALLOW,
+aoflcorp-freighter-0.0.1,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+apple-internal-security-library-v99-100.0.1,ALLOW,,ALLOW,
+apple-internal-security-poc-frank-99.9.9-poc-frank,ALLOW,,ALLOW,
+atlas-user-monitor-9.5.6,BLOCK,R1:chain x1|R2:network-attempt x1,BLOCK,R1:chain x1|R2:network-attempt x1
+audio-game-1.29.1,ALLOW,,ALLOW,
+auth0-mcp-server-1.2.3,ALLOW,,ALLOW,
+auto-claim-service-1.3.0,ALLOW,,ALLOW,
+awetz-99.9.24,BLOCK,R3:curl x13,BLOCK,R3:curl x13
+azure-postgresql-auth-1.1.5,BLOCK,R3:whoami x1|R3:hostname x1,BLOCK,R3:whoami x1|R3:hostname x1
+base-plugin-2.6.2,BLOCK,R3:hostname x1|R3:whoami x1,BLOCK,R3:hostname x1|R3:whoami x1|R1:chain x2|R2:network-attempt x2
+bayu-dodol73-riris-3.1.4,ALLOW,,ALLOW,
+beanstalk-api-1.0.0,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+biconomy-dev-19.4.9,ALLOW,,ALLOW,
+bingx-production-19.4.9,ALLOW,,ALLOW,
+bitget-dev-19.4.9,ALLOW,,ALLOW,
+bitrue-internal-19.4.9,ALLOW,,ALLOW,
+bootty-win32-x64-msvc-0.1.8,ALLOW,,ALLOW,
+callcenter-frontend-helpers-99.0.2025091-3.11,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+calypso-analytics-999.999.999,ALLOW,,ALLOW,
+cclr-booked-1.0.0,BLOCK,R3:whoami x1,BLOCK,R3:whoami x1
+chai-as-attracted-2.77.1,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+chai-bin-1.1.7,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+chain-promised-async-3.5.5,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+chalk-config-2.14.8,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+chatbot-dashboard-100.9.9,BLOCK,R3:hostname x1|R3:whoami x1,BLOCK,R3:hostname x1|R3:whoami x1
+cindy-tongseng20-riris-1.3.1,ALLOW,,ALLOW,
+circuit-codegen-annotations-test-10.0.1,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+circuit-foundation-10.0.1,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+cktool.config-1000.0.1,BLOCK,R3:whoami x1|R3:hostname x1,BLOCK,R3:whoami x1|R3:hostname x1|R1:chain x2|R2:network-attempt x2
+clear-crimson-leech-1.6.6,ALLOW,,ALLOW,
+clearpool-table-99.99.99,BLOCK,R3:base64 x2|R3:whoami x1|R3:hostname x1|R3:sed x1|R3:tr x2,BLOCK,R3:base64 x2|R3:whoami x1|R3:hostname x1|R3:sed x1|R3:tr x2
+client-authentication-module-99.0.2,ALLOW,,BLOCK,R1:chain x10|R2:network-attempt x10
+client-file-manager-module-99.0.2,ALLOW,,BLOCK,R1:chain x10|R2:network-attempt x10
+cloudplatform-single-spa-svp-gateways-99.99.99,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+coinmate-typescript-client-99.0.1,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+coinpayments-api-1.0.1,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+confluence-drag-and-drop-99.99.2,BLOCK,R3:whoami x1|R3:hostname x1|R3:date x1,BLOCK,R3:whoami x1|R3:hostname x1|R3:date x1
+cookie-mapper-1.1.0,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+cro-pricing-1.0.9,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+cryptodao-config-99.99.99,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+csv-parsing-xyz-1.0.0,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+dawid-insecure-npm-1.0.1,ALLOW,,ALLOW,
+debugger-local-8.8.8,BLOCK,R3:whoami x1|R3:hostname x1|R3:curl x1,BLOCK,R3:whoami x1|R3:hostname x1|R3:curl x1
+deel-core-client-payroll-onboarding-types-99.9.1,ALLOW,,BLOCK,R1:chain x6|R2:network-attempt x6
+dep-confusion-poc-monke-1.1.1,BLOCK,R3:whoami x1|R3:hostname x1,BLOCK,R3:whoami x1|R3:hostname x1|R1:chain x4|R2:network-attempt x4
+desmosclasswork-1.0.0,ALLOW,,ALLOW,
+dessandro-classie-1.0.0,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+detection-rules-explorer-100.3.0,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+dev-api-client-33.12.12,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+dewanto-botok17-miaww-3.1.2,ALLOW,,ALLOW,
+dewi-taiwan31-riris-3.2.3,ALLOW,,ALLOW,
+discord-json-requests-1.0.6,ALLOW,,ALLOW,
+donateweb-26.1.1,BLOCK,R3:hostname x1|R3:curl x1,BLOCK,R3:hostname x1|R3:curl x1
+dono-gado-gado81-riris-1.2.3,ALLOW,,ALLOW,
+drift-v1-cli-1.1.0,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+ecto-engine-99.0.0,BLOCK,R1:chain x23|R2:network-attempt x23,BLOCK,R1:chain x53|R2:network-attempt x53
+editorial-mse-authentication-ui-99.0.1,BLOCK,R3:whoami x1|R3:id x1,BLOCK,R3:whoami x1|R3:id x1|R1:chain x2|R2:network-attempt x2
+eka-rangi78-sluey-2.2.1,ALLOW,,ALLOW,
+eko-klentik56-riris-4.3.2,ALLOW,,ALLOW,
+elegant_catfish_z3n-3.3.2,ALLOW,,ALLOW,
+elf-stats-festive-hollyberry-572-9.9.8,BLOCK,R3:cat x1,BLOCK,R3:cat x1
+elf-stats-shimmering-toolkit-483-1.0.1,ALLOW,,ALLOW,
+elf-stats-sparkly-snowglobe-243-1.0.0,ALLOW,,ALLOW,
+elf-stats-sugarplum-snowman-116-1.0.0,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+elf-stats-whimsical-satchel-586-1.0.0,ALLOW,,ALLOW,
+elysium-checkout-3.0.3,BLOCK,R3:id x1,BLOCK,R3:id x1
+epic-native-client-utils-1.0.0,ALLOW,,ALLOW,
+epic-ue-components-1.0.0,ALLOW,,ALLOW,
+epic-webpack-node-externals-1.0.0,ALLOW,,ALLOW,
+eslint-9-99.0.9,ALLOW,,ALLOW,
+eslint-config-sipp-7.1.9,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+espace-client-axafr-chat-genesys-auth-1.0.0,BLOCK,R3:whoami x1|R3:hostname x1,BLOCK,R3:whoami x1|R3:hostname x1
+espace-client-axafr-completer-arret-travail-1.0.0,BLOCK,R3:whoami x1|R3:hostname x1,BLOCK,R3:whoami x1|R3:hostname x1
+evt-cdk-codepipeline-7.0.1,BLOCK,R3:whoami x1|R3:hostname x1,BLOCK,R3:whoami x1|R3:hostname x1
+examples-lib-99.0.9,ALLOW,,ALLOW,
+express-document-sdk-99.0.0,BLOCK,R3:hostname x1|R3:whoami x1,BLOCK,R3:hostname x1|R3:whoami x1
+external_butterfly_z3n-1.2.2,ALLOW,,ALLOW,
+fadhil-nasisayur49-ruro-3.2.2,ALLOW,,ALLOW,
+fadhil-saguer1-sluey-3.3.1,ALLOW,,ALLOW,
+fast_sawfish_z3n-2.1.2,ALLOW,,ALLOW,
+favourable_bobolink_z3n-3.4.4,ALLOW,,ALLOW,
+few-coffee-earwig-2.1.8,ALLOW,,ALLOW,
+few_viper_z3n-1.1.4,ALLOW,,ALLOW,
+filen-apps-9.0.1,BLOCK,R3:hostname x1|R3:whoami x1,BLOCK,R3:hostname x1|R3:whoami x1|R1:chain x2|R2:network-attempt x2
+filename-rules-3.9.0,ALLOW,,ALLOW,
+filiogrean-icon-3.23.8,ALLOW,,ALLOW,
+financialtimes-classic-1.2.0,BLOCK,R3:whoami x1|R3:hostname x1,BLOCK,R3:whoami x1|R3:hostname x1
+fitri-rangi55-sluey-4.1.1,ALLOW,,ALLOW,
+flash-tecnologia-1.1.0,ALLOW,,ALLOW,
+fluttering_unicorn_z3n-1.3.3,ALLOW,,ALLOW,
+font-impact-2.0.2,ALLOW,,ALLOW,
+formio-plugin-offline-1.18.15,BLOCK,R3:uname x1|R3:hostname x1,BLOCK,R3:uname x1|R3:hostname x1
+giffgaff-status-339.52.1,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+gilang-kue60-miaww-4.2.2,ALLOW,,ALLOW,
+gita-lapis50-miaww-1.1.2,ALLOW,,ALLOW,
+govois-1.0.9,ALLOW,,ALLOW,
+grafana-amazonprometheus-datasource-1.0.0,ALLOW,,ALLOW,
+hadi-klipo87-miaww-1.3.3,ALLOW,,ALLOW,
+hadi-nasi65-ruro-1.4.2,ALLOW,,ALLOW,
+hadi-toge94-riris-3.3.1,ALLOW,,ALLOW,
+hanafi-kupat41-miaww-1.2.3,ALLOW,,ALLOW,
+hcs-image-viewer-1.0.2,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+helosifjowe2342-8.0.5,BLOCK,R3:hostname x1|R3:curl x1,BLOCK,R3:hostname x1|R3:curl x1
+hemanshu_patil-xcode-windows-x64-1.1.26,ALLOW,,ALLOW,
+hendra-bubursumsum17-sukiwir-1.4.2,ALLOW,,ALLOW,
+hendra-kembang68-ruro-3.1.3,ALLOW,,ALLOW,
+hibernate-validator-1.0.0,ALLOW,,ALLOW,
+hrpq1wq123-1.0.0,ALLOW,,ALLOW,
+hub-la-payments-proto-12.0.5,ALLOW,,ALLOW,
+ida-gulai46-wekto-2.2.1,ALLOW,,ALLOW,
+ideals-utils-1.0.2,ALLOW,,ALLOW,
+ig-lighthouse-security-audits-2.3.0,BLOCK,R3:hostname x1|R3:whoami x1,BLOCK,R3:hostname x1|R3:whoami x1
+image-agent-99.0.9,ALLOW,,ALLOW,
+indexhsjskks-1337.0.0,BLOCK,R3:whoami x1|R3:hostname x1,BLOCK,R3:whoami x1|R3:hostname x1
+industrial_marsupial_z3n-3.3.3,ALLOW,,ALLOW,
+inevitable_magpie-appteadev-1.1.3,ALLOW,,ALLOW,
+init-router-2.0.1,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+initial-path-2.3.8,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+integration-date-1.0.0,BLOCK,R3:whoami x1|R3:hostname x1,BLOCK,R3:whoami x1|R3:hostname x1
+integrator-2830-1.4.5,ALLOW,,ALLOW,
+internallib_v320-1.0.3,ALLOW,,ALLOW,
+internallib_v669-1.0.3,ALLOW,,ALLOW,
+invalid-polyfill-boolean-99.0.9,ALLOW,,ALLOW,
+ironrouter-99.99.2,BLOCK,R3:whoami x1|R3:hostname x1,BLOCK,R3:whoami x1|R3:hostname x1
+iwan-ruwet95-sluey-2.3.4,ALLOW,,ALLOW,
+java-common-1337.0.0,BLOCK,R3:hostname x1|R3:base64 x3|R3:whoami x1,BLOCK,R3:hostname x1|R3:base64 x3|R3:whoami x1
+jio-payment-sdk-1.4.6,ALLOW,,ALLOW,
+joko-mieayam68-sluey-3.3.4,ALLOW,,ALLOW,
+josson-1.0.0,ALLOW,,ALLOW,
+js-to-lua-lua-types-1.0.0,ALLOW,,ALLOW,
+json-tree-preview-6.5.8,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+jsontoken-extend-1.0.13,ALLOW,,ALLOW,
+jsx-import-test-1.0.1,ALLOW,,ALLOW,
+k6-studio-90.99.99,ALLOW,,BLOCK,R1:chain x8|R2:network-attempt x8
+kiwi-module-search-3.1.2,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+kolkata-0.0.0-dev-202603280649,ALLOW,,ALLOW,
+laila-rangginang16-breki-2.3.1,ALLOW,,ALLOW,
+lfs-ui-22.0.0,ALLOW,,ALLOW,
+lightbeam-we-1.0.0,BLOCK,R3:hostname x1,BLOCK,R3:hostname x1
+lisa-semur34-ruro-4.2.3,ALLOW,,ALLOW,
+local_viper_z3n-4.3.3,ALLOW,,ALLOW,
+luanda-0.0.0-dev-202603280649,ALLOW,,ALLOW,
+mad-1.2.8.2.2.8-1.0.0,ALLOW,,ALLOW,
+mad-2.0.1.2.2.8.-1.0.1,ALLOW,,ALLOW,
+magic-porta1-89.3.5,ALLOW,,BLOCK,R1:chain x6|R2:network-attempt x6
+mahesa-ubi67-breki-4.4.2,ALLOW,,ALLOW,
+mdp-client-web-99.99.1,BLOCK,R3:whoami x2|R3:hostname x2|R3:date x2,BLOCK,R3:whoami x2|R3:hostname x2|R3:date x2
+medialink-ml-yuzu-widget-2.0.2,ALLOW,,ALLOW,
+mlspace-profile-99.99.99,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+moodle-core_filepicker-1.2.0,ALLOW,,ALLOW,
+moonpay-widget-1.1.0,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+ms-azuretools.vscode-azureresourcegroups-99.99.99,BLOCK,R3:whoami x1,BLOCK,R3:whoami x1
+ms-gsl-99.0.0,BLOCK,R3:hostname x1|R3:whoami x1|R3:tr x2|R3:fold x1,BLOCK,R3:hostname x1|R3:whoami x1|R3:tr x2|R3:fold x1
+mulyono-lapis79-sluey-1.1.2,ALLOW,,ALLOW,
+my-ttt-1.0.0,ALLOW,,ALLOW,
+mysteryxyz228-0.30.99,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+n8n-nodes-hfgjf-irtuinvcm-lasdqewriit-0.0.8,ALLOW,,ALLOW,
+nana-soto65-breki-1.4.4,ALLOW,,ALLOW,
+neo4j-apoc-1.0.1,BLOCK,R1:chain x1|R2:network-attempt x1,BLOCK,R1:chain x1|R2:network-attempt x1
+nestor_hexom-garfield-1.0.0,ALLOW,,ALLOW,
+net_koi_z3n-4.1.3,ALLOW,,ALLOW,
+next-plugin-uni-i18n-1.0.5,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+nextiva-dot-com-1.1.2,BLOCK,R3:whoami x1|R3:id x1,BLOCK,R3:whoami x1|R3:id x1|R1:chain x2|R2:network-attempt x2
+nf-cons-log-3.2.2,ALLOW,,ALLOW,
+nf-graph-examples-1.0.1,BLOCK,R1:chain x1|R2:network-attempt x1,BLOCK,R1:chain x5|R2:network-attempt x5
+ng-cat-common-9.99.99,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+nina-brengkes53-ruro-4.3.4,ALLOW,,ALLOW,
+node-validators-1.1.4,ALLOW,,ALLOW,
+nodejs-example-google-cloud-monitoring-10.0.1,BLOCK,R3:cat x1,BLOCK,R3:cat x1|R1:chain x2|R2:network-attempt x2
+norequest-akash-69.0.0,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+nosy_parrotfish_z3n-2.1.2,ALLOW,,ALLOW,
+nurul-kue46-breki-3.1.4,ALLOW,,ALLOW,
+nurul-lepet58-sukiwir-4.3.2,ALLOW,,ALLOW,
+okfe-serverless-conf-9999.0.0,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+opiumbest-1.1.1,ALLOW,,ALLOW,
+orderly.network-9.9.9,BLOCK,R3:hostname x1|R3:whoami x1|R3:curl x1,BLOCK,R3:hostname x1|R3:whoami x1|R3:curl x1
+original_swallow_z3n-1.3.1,ALLOW,,ALLOW,
+outer_opossum_z3n-2.2.3,ALLOW,,ALLOW,
+overdrive-db-2.4.6,ALLOW,,ALLOW,
+overstock-component-library-6.6.2,BLOCK,R3:whoami x3|R3:hostname x3,BLOCK,R3:whoami x3|R3:hostname x3
+oxrvlllcaj-1.0.0,BLOCK,R1:chain x1|R2:network-attempt x1,BLOCK,R1:chain x1|R2:network-attempt x1
+ozon-complt-antibot-handler-99.0.3,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+pa-client-power-code-sdk-0.0.1,ALLOW,,ALLOW,
+package-inherit-0.1.4,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+parliament-ui-components-7.1.1,ALLOW,,ALLOW,
+paseto3-10.0.1,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+payment-tx-params-api-0.1.0,ALLOW,,ALLOW,
+paymentread-paypal-2.9.0,BLOCK,R3:whoami x1|R3:hostname x1|R3:tr x8|R3:sed x1,BLOCK,R3:whoami x1|R3:hostname x1|R3:tr x8|R3:sed x1
+pear-wrk-wdk-0.0.5,ALLOW,,ALLOW,
+pi-petyano-1.0.0,ALLOW,,ALLOW,
+pixzen-1.0.1,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+portin-94.2.1,BLOCK,R3:whoami x1|R3:hostname x1,BLOCK,R3:whoami x1|R3:hostname x1
+pp-react-content-loader-2.2.9,BLOCK,R1:chain x1|R2:network-attempt x1,BLOCK,R1:chain x5|R2:network-attempt x5
+primebeem-db-1.0.3,ALLOW,,ALLOW,
+private-packages-sharing-sessionz-1.9.8,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+protobufjs-shopee-6.5.8,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+putra-mendoan27-ruro-4.4.1,ALLOW,,ALLOW,
+quality-cli-6.5.8,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+react-hook-form-js-1.0.1,ALLOW,,ALLOW,
+react-router-dom.js-1.0.0,ALLOW,,ALLOW,
+react-simple-utils-kit-1.4.1,BLOCK,R3:cat x1|R3:grep x1|R3:head x1,BLOCK,R3:cat x1|R3:grep x1|R3:head x1
+react-spectrum-monorepo-3.0.0,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+reacts-gh-100.101.1337,BLOCK,R3:whoami x1|R3:hostname x1|R3:cat x2,BLOCK,R3:whoami x1|R3:hostname x1|R3:cat x2
+redirect-eeu53f-1.0.0,ALLOW,,ALLOW,
+redirect-fd91u6-1.0.0,ALLOW,,ALLOW,
+redirect-hx522h-1.0.0,ALLOW,,ALLOW,
+redirect-nzoblt-1.0.0,ALLOW,,ALLOW,
+redundant_muskox_z3n-1.3.4,ALLOW,,ALLOW,
+reftest-helper-for-ae1x-7.5.7,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+reve-wix-test-1.0.5,BLOCK,R1:chain x1|R2:network-attempt x1,BLOCK,R1:chain x1|R2:network-attempt x1
+rich_camel_z3n-4.4.1,ALLOW,,ALLOW,
+ripio-fn-99.0.2,BLOCK,R3:whoami x1|R3:id x1|R3:cat x1,BLOCK,R3:whoami x1|R3:id x1|R3:cat x1|R1:chain x8|R2:network-attempt x8
+riskchallengeserv-paypal-19.0.2,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+rtxbbtyols-1.0.0,ALLOW,,ALLOW,
+saferpay-eslint-config-base-5.9.2,BLOCK,R3:whoami x1|R3:hostname x1,BLOCK,R3:whoami x1|R3:hostname x1|R1:chain x2|R2:network-attempt x2
+sahasuhdjdhajdhja-0.1.0,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+sap-catname-0.0.0,BLOCK,R3:whoami x1|R3:hostname x1|R3:base64 x1,BLOCK,R3:whoami x1|R3:hostname x1|R3:base64 x1
+sas-dvr-ltjs-sasicu-118.3.0,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+sber-ecom-core-sberpay-widget-99.5.8,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+sbrugna-1.0.3,ALLOW,,ALLOW,
+scrt-www-0.1.1,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+service-and-repairs-awpintegrationlib-20.0.0,BLOCK,R3:cat x1,BLOCK,R3:cat x1|R1:chain x2|R2:network-attempt x2
+sporta-technology-d11-web-components.avatar-0.0.9999,BLOCK,R3:hostname x2,BLOCK,R3:hostname x2
+sporta-technology-d11-web-components.icon-element-0.0.9999,BLOCK,R3:hostname x2,BLOCK,R3:hostname x2
+stellarshift-abi-tools-1.0.3,ALLOW,,ALLOW,
+subdashboard-shared-15.0.2,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+t-in-one-add_application_tid-5.7.1,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+winstan-binston-1.0.5,ALLOW,,ALLOW,
+wizloft-harness-plugin-file-events-0.1.0-alpha.2,ALLOW,,ALLOW,
+xd37hxassent-copilot-poc-jira-1.0.1,BLOCK,R3:dir x1,BLOCK,R3:dir x1|R1:chain x2|R2:network-attempt x2
+zuora-marketing-zuora-marketing-website-2.0.0,BLOCK,R3:whoami x1|R3:id x1,BLOCK,R3:whoami x1|R3:id x1|R1:chain x2|R2:network-attempt x2

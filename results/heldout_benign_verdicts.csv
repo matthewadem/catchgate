@@ -1,0 +1,121 @@
+package,verdict_exempt,rules_exempt,verdict_strict,rules_strict
+abandonware-bluetooth-hci-socket-0.5.3-12,BLOCK,R3:node-pre-gyp x1|R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-pre-gyp x1|R3:node-gyp-build x1|R3:node-gyp-build-test x1
+automattic-yara-2.7.0,BLOCK,R3:node-pre-gyp x1,BLOCK,R3:node-pre-gyp x1|R1:chain x2|R2:network-attempt x2
+aws-crt-1.33.4,BLOCK,R3:ldd x11,BLOCK,R3:ldd x11
+bcrypt-6.0.0,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+beamcoder-prebuild-0.7.2-rc.1,BLOCK,R3:npx x1,BLOCK,R3:npx x1
+blake2-5.0.1,ALLOW,,ALLOW,
+bluetooth-hci-socket-0.5.1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+buffertools-2.1.6,ALLOW,,ALLOW,
+c2pa-node-0.5.26,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+canvas-3.2.3,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+canvas-prebuilt-2.0.0-alpha.14,BLOCK,R3:node-pre-gyp x1|R3:getconf x11,BLOCK,R3:node-pre-gyp x1|R3:getconf x11|R1:chain x2|R2:network-attempt x2
+cdktf-node-pty-prebuilt-multiarch-0.10.2,ALLOW,,ALLOW,
+chdb-3.6.0,ALLOW,,ALLOW,
+claude-code-termux-1.0.191,ALLOW,,ALLOW,
+confluentinc-kafka-javascript-1.11.0,BLOCK,R3:node-pre-gyp x1,BLOCK,R3:node-pre-gyp x1|R1:chain x2|R2:network-attempt x2
+contentauth-c2pa-node-0.12.2,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+contextify-1.0.0,ALLOW,,ALLOW,
+cpu-features-0.0.10,ALLOW,,ALLOW,
+db2-0.1.2,ALLOW,,ALLOW,
+dbus-1.0.7,ALLOW,,ALLOW,
+dicom-dimse-native-2.6.1,BLOCK,R3:npx x1|R3:prebuild-install x1|R3:git x13,BLOCK,R3:npx x1|R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2|R3:git x13
+discordjs-opus-0.11.0,BLOCK,R3:node-pre-gyp x1,BLOCK,R3:node-pre-gyp x1|R1:chain x2|R2:network-attempt x2
+documenso-skia-canvas-3.0.8-documenso.3,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+dugite-3.3.3,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+electron-click-drag-plugin-2.0.2,ALLOW,,ALLOW,
+electron-edge-js-45.0.0,ALLOW,,ALLOW,
+elyra-canvas-13.53.0,BLOCK,R3:ibmtelemetry x22,BLOCK,R3:ibmtelemetry x22
+execSync-1.0.2,ALLOW,,ALLOW,
+faiss-node-0.5.1,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+fibers-5.0.3,BLOCK,R3:getconf x22|R3:nodejs x1,BLOCK,R3:getconf x22|R3:nodejs x1
+fibers_node_v8-3.1.5,ALLOW,,ALLOW,
+genx-2.0.0,ALLOW,,ALLOW,
+harper-fabric-embeddings-0.5.0,ALLOW,,ALLOW,
+heapdump-0.3.15,ALLOW,,ALLOW,
+hnswlib-node-3.0.0,ALLOW,,ALLOW,
+homebridge-node-pty-prebuilt-multiarch-0.15.0,ALLOW,,ALLOW,
+hypertube-binaries-3.2.1,ALLOW,,ALLOW,
+ibm_db-4.1.1,ALLOW,,BLOCK,R1:chain x4|R2:network-attempt x4
+idb-connector-1.3.1,ALLOW,,ALLOW,
+inotify-1.4.6,ALLOW,,ALLOW,
+java-0.19.0,ALLOW,,ALLOW,
+kerberos-7.0.0,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+keytar-7.9.0,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+krb5-0.5.5,ALLOW,,ALLOW,
+libpq-1.11.0,ALLOW,,ALLOW,
+libxmljs-1.0.11,BLOCK,R3:node-pre-gyp x1,BLOCK,R3:node-pre-gyp x1|R1:chain x2|R2:network-attempt x2
+libxmljs2-0.37.0,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+linux-device-2.1.4,ALLOW,,ALLOW,
+lox-audioserver-node-librespot-0.5.1,ALLOW,,ALLOW,
+lru-native2-1.2.6,ALLOW,,ALLOW,
+lzma-native-8.0.6,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+lzo-0.4.11,ALLOW,,ALLOW,
+macos-alias-0.2.12,ALLOW,,ALLOW,
+mcp-sqlite-1.0.9,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+microsoft-winappcli-0.8.0,ALLOW,,ALLOW,
+midi-2.0.0,ALLOW,,ALLOW,
+milaboratories-pframes-rs-node-1.3.1,BLOCK,R3:node-pre-gyp x1,BLOCK,R3:node-pre-gyp x1|R1:chain x2|R2:network-attempt x2
+mongodb-js-zstd-7.0.0,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+mountutils-2.0.8,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+murmurhash-native-3.5.2,BLOCK,R3:node-pre-gyp x1,BLOCK,R3:node-pre-gyp x1|R1:chain x2|R2:network-attempt x2
+native-watchdog-1.4.2,ALLOW,,ALLOW,
+naudiodon-2.3.6,ALLOW,,ALLOW,
+naudiodon2-2.5.0,ALLOW,,ALLOW,
+neofuse-0.0.1-rc.3,ALLOW,,ALLOW,
+newrelic-native-metrics-13.1.0,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+nice-napi-1.0.2,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+node-av-7.1.0,ALLOW,,ALLOW,
+node-calls-python-1.13.0,ALLOW,,ALLOW,
+node-libgpiod-0.6.0,ALLOW,,ALLOW,
+node-llama-cpp-3.22.3,ALLOW,,ALLOW,
+node-postal-1.3.0,ALLOW,,ALLOW,
+node-pty-prebuilt-multiarch-0.10.1-pre.5,BLOCK,R3:prebuild-install x1|R3:getconf x11,BLOCK,R3:prebuild-install x1|R3:getconf x11|R1:chain x2|R2:network-attempt x2
+node-rdkafka-3.6.1,ALLOW,,ALLOW,
+node-snap7-1.0.9,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+node-zopfli-2.1.4,BLOCK,R3:prebuild-install x2|R3:getconf x22,BLOCK,R3:prebuild-install x2|R3:getconf x22
+node-zopfli-es-2.0.6,ALLOW,,ALLOW,
+nucleo-sharp-1.5.1,ALLOW,,ALLOW,
+odbc-2.6.0,BLOCK,R3:node-pre-gyp x1,BLOCK,R3:node-pre-gyp x1|R1:chain x2|R2:network-attempt x2
+ohos-ports-sharp-0.33.5-beta.1,ALLOW,,ALLOW,
+openhands-agent-canvas-1.45.0,ALLOW,,ALLOW,
+paymoapp-electron-shutdown-handler-1.2.0,ALLOW,,ALLOW,
+png-img-5.0.1,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+pokusew-pcsclite-0.6.0,ALLOW,,ALLOW,
+polarsignals-custom-labels-0.3.9,ALLOW,,ALLOW,
+port-labs-jq-node-bindings-1.0.6,ALLOW,,ALLOW,
+pprof-5.0.0,ALLOW,,ALLOW,
+protagonist-2.3.0,ALLOW,,ALLOW,
+re2-1.27.2,BLOCK,R3:install-from-cache x1|R3:getconf x11,BLOCK,R3:install-from-cache x1|R3:getconf x11|R1:chain x6|R2:network-attempt x6
+rtinternal-java-0.18.0-rtinternal-jdk11-r4,BLOCK,R3:node-pre-gyp x1,BLOCK,R3:node-pre-gyp x1|R1:chain x2|R2:network-attempt x2
+ruv-swarm-2.0.1,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+sderrow-fast-blocked-at-0.1.0,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+secp256k1-5.0.2,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+serialport-bindings-cpp-13.0.1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+snyk-node-dump-stacks-1.8.3,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+sqlite3-6.0.1,BLOCK,R3:prebuild-install x1,BLOCK,R3:prebuild-install x1|R1:chain x2|R2:network-attempt x2
+stagetimerio-grandiose-0.2.1,ALLOW,,BLOCK,R1:chain x6|R2:network-attempt x6
+talib-2.0.6,ALLOW,,ALLOW,
+tensorflow-tfjs-node-4.22.0,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+themost-sqlite-3.26.2,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+tls-impersonate-0.2.2,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+tree-sitter-0.25.1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+tree-sitter-c-sharp-0.24.0,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+tree-sitter-gdscript-6.1.0,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+trufflesuite-bigint-buffer-1.1.10,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+utimes-5.2.1,BLOCK,R3:node-pre-gyp x1,BLOCK,R3:node-pre-gyp x1|R1:chain x2|R2:network-attempt x2
+utp-native-2.5.3,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+v8-profiler-next-1.10.0,BLOCK,R3:node-pre-gyp x1|R3:getconf x11,BLOCK,R3:node-pre-gyp x1|R3:getconf x11|R1:chain x2|R2:network-attempt x2
+vlcn.io-crsqlite-0.16.3,ALLOW,,BLOCK,R1:chain x2|R2:network-attempt x2
+vscode-deviceid-0.1.6,ALLOW,,ALLOW,
+vscode-native-watchdog-1.4.6,ALLOW,,ALLOW,
+vscode-spdlog-0.15.8,ALLOW,,ALLOW,
+vscode-sqlite3-4.0.11,ALLOW,,ALLOW,
+vscode-sqlite3-5.1.14-vscode,ALLOW,,ALLOW,
+webworker-threads-0.7.17,ALLOW,,ALLOW,
+win-version-info-6.0.1,ALLOW,,ALLOW,
+windows-foreground-love-0.6.1,ALLOW,,ALLOW,
+winlinux-krb-session-key-1.1.0,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1,BLOCK,R3:node-gyp-build x1|R3:node-gyp-build-test x1
+yencode-1.2.4,ALLOW,,ALLOW,
+zeromq-6.8.0,ALLOW,,ALLOW,
+zlib-sync-0.1.10,ALLOW,,ALLOW,
